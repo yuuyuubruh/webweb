@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 \# BMI Calculator
 
 
@@ -86,3 +87,6 @@ bmi-assignment/
 
 \- Obese: BMI >= 30
 
+=======
+# web2
+>>>>>>> 3aad5b1e4d21d323718532a8db729468ca42ee70
